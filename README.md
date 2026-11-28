@@ -20,7 +20,7 @@ If you find this survey or repository useful, please cite:
   author  = {Singh, Binay Kumar and Chakraborty, Somenath and Almalki, Ali Jaber},
   journal = {Academia AI and Applications},
   year    = {2026},
-  note    = {Under review}
+  note    = {https://www.preprints.org/manuscript/202611.2992}
 }
 ```
 
